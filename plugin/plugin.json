@@ -1,0 +1,11 @@
+{
+  "name": "qa-testing-suite",
+  "displayName": "Unified QA & Testing Suite",
+  "version": "3.0.0",
+  "description": "Interactive AI QA Architect & unified testing suite: extracts domain business rules & entity visibility preconditions, asks 3-mode auth & approval questions, builds a phased QA Roadmap for Accept/Edit/Decline sign-off, runs in Live Visual Watch Mode across Web, Dashboards & Android APKs, and audits clustered findings via 2 token-optimized subagents.",
+  "suggestedPrompts": [
+    "Test https://staging.example.com (discover everything, check spelling, UX/UI, and all scenarios)",
+    "Test this Android app APK on emulator: C:\\path\\to\\app.apk",
+    "Audit APIs, auth boundaries, unit tests, and release readiness in this repo"
+  ]
+}
